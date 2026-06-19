@@ -1,0 +1,44 @@
+/* Animated Gradient Background */
+
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+
+  background: linear-gradient(
+    -45deg,
+    #ff6b6b,
+    #6c5ce7,
+    #00cec9,
+    #ffeaa7
+  );
+
+  background-size: 400% 400%;
+  animation: gradientFlow 12s ease infinite;
+}
+
+h1 {
+  color: white;
+  font-size: 4rem;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Animation */
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}

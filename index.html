@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="icon" href="favicon.jpg" />
+  <title>Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-container" role="main">
+    <header class="logo">
+      <div class="mark">
+        <!-- Replace 'logo.png' with your logo image file -->
+        <img src="logo.png" alt="Logo" class="logo-image">
+      </div>
+      <div>
+        <h2>Welcome back</h2>
+        <div class="lead muted">Sign in to your account to continue</div> 
+      </div>
+    </header>
+
+    <form id="loginForm" class="form" action="#" method="post" novalidate>
+      <div class="input-group">
+        <label class="sr-only" for="email">Email</label>
+        <input id="email" class="input" type="email" name="email" placeholder="Email address" required aria-required="true">
+        <div class="error" id="emailError" aria-live="polite"></div>
+      </div>
+
+      <div class="input-group input-wrap">a
+        <label class="sr-only" for="password">Password</label>
+        <input id="password" class="input" type="password" name="password" placeholder="Password" required aria-required="true">
+        <button type="button" class="toggle-pass" id="togglePass" aria-label="Show password">Show</button>
+        <div class="error" id="passwordError" aria-live="polite"></div>
+      </div>
+
+      <div class="row">
+        <label class="checkbox"><input id="remember" type="checkbox" name="remember"> Remember me</label>
+        <a class="forgot" href="#">Forgot?</a>
+      </div>
+
+      <button class="btn" type="submit">Sign In</button>
+
+      <div class="or">or continue with</div>
+      <div class="socials">
+        <a class="social" href="#">Google</a>
+      </div>
+
+      <div class="small">Don't have an account? <a href="#">Sign up</a></div>
+    </form>
+
+    <div id="toast" role="status" aria-live="polite" class="toast" hidden></div>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
